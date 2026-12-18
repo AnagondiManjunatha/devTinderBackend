@@ -1,0 +1,15 @@
+node_modules
+.env
+# Environment variables
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Local files
+.DS_Store
+
+# Uploaded user files
+uploads/*
+!uploads/.gitkeep

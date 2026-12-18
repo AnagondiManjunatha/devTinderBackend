@@ -1,0 +1,11 @@
+const mongoose = require("mongoose");
+
+const connectDB = async () => {
+  if (!process.env.DB_CONNECTION_SECRET) {
+    throw new Error("DB_CONNECTION_SECRET is missing from .env");
+  }
+
+  await mongoose.connect(process.env.DB_CONNECTION_SECRET);
+};
+
+module.exports = connectDB;
